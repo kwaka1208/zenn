@@ -1,5 +1,5 @@
 ---
-title: 小さなグループのためのゆっくり届くイベント管理サイト「fireside」
+title: 小さなグループのためのイベント管理サイト「fireside」
 emoji: 🔥
 type: idea
 topics: [OSS, Firebase, GitHubActions, GitHubPages, イベント管理]
