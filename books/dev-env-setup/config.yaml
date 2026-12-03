@@ -1,22 +1,7 @@
 title: 開発環境構築ガイド
-summary: Windows, macOS, Linux 対応。WSL, Node.js, Python, Git のインストールと Python 仮想環境の構築方法を解説します。.editorconfig による統一、PATH の設定、make コマンドの使い方も収録。
+summary: この本は新しいサイト「crossroads books」に移動しました。最新の内容は https://books.crssrds.jp/dev-env-setup/ からお読みください。
 topics: [nodejs, python, git, 環境構築]
 published: true
 price: 0
 chapters:
-  - 01_intro
-  - changelog
-  - 02_pwsh
-  - 03_wsl
-  - 04_homebrew
-  - 05_git
-  - 06_nodejs
-  - 07_python
-  - 08_python_venv
-  - 09_ssh_keygen
-  - 10_ssh_multiple
-  - 11_explorer
-  - 12_editorconfig
-  - 13_path
-  - 14_make
-  - 15_install-visual-studio-code
+  - moved
