@@ -3,7 +3,7 @@ title: 生成AIが会話の途中で前の話を忘れるのはなぜ？仕組�
 emoji: "🧠"
 type: idea
 topics: [生成AI, ChatGPT, Claude, Gemini, AI活用]
-published: false
+published: true
 ---
 
 ## はじめに
