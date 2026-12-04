@@ -1,5 +1,5 @@
 ---
-title: 生成AIが会話の途中で前の話を忘れるのはなぜ？仕組みと上手な付き合い方
+title: 生成AIが前の話を忘れるのはなぜ？仕組みと上手な付き合い方
 emoji: "🧠"
 type: idea
 topics: [生成AI, ChatGPT, Claude, Gemini, AI活用]
