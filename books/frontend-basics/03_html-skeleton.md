@@ -187,7 +187,7 @@ HTML は、文書のそれぞれの部分が「何であるか」をブラウザ
       <h2>このページについて</h2>
       <p>
         このページは、本
-        「<a href="https://zenn.dev/kwaka1208/books/frontend-basics">作ってわかる HTML/CSS/JavaScript</a>」
+        「<a href="https://books.crssrds.jp/frontend-basics/">作ってわかる HTML/CSS/JavaScript</a>」
         の教材です。
       </p>
       <p>本のデータは、著作権の切れた<strong>青空文庫</strong>の作品を例に使っています。</p>
